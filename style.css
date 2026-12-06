@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #222222;
+}
+
+#main-header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+main {
+  width: 80%;
+  margin: 25px auto;
+}
+
+h1 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin: 0 0 8px 0;
+}
+
+h2 {
+  text-align: center;
+  text-decoration: underline;
+  color: rgb(30, 58, 95);
+  margin-top: 30px;
+}
+
+h3 {
+  color: hsl(205, 65%, 35%);
+  margin-top: 0;
+}
+
+.event-card {
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul li {
+  background-color: #ffffff;
+  border-left: 4px solid #1e3a5f;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+
+ul li i {
+  margin-right: 8px;
+  color: #1e3a5f;
+}
+
+.buttons {
+  text-align: center;
+  margin: 25px 0;
+}
+
+button {
+  padding: 0.7em 1.4em;
+  border-radius: 6px;
+  border: none;
+  background-color: #1e3a5f;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0 6px;
+}
+
+button:hover {
+  background-color: #2d598a;
+}
+
+button i {
+  margin-right: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #e2e8f0;
+  color: #333333;
+  margin-top: 30px;
+}
